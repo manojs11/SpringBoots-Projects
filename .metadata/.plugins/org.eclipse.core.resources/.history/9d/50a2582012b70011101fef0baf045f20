@@ -1,0 +1,24 @@
+package com.example.demo;
+
+public class EmployeeMapper {
+
+	public Employee toEntity(EmployeeRequest request) {
+		Employee obj = Employee.builder()
+
+				.userName(request.getUsername()).gender(request.getGender())
+
+				.salary(request.getSalary()).build();
+
+		return obj;
+
+	}
+	
+	public EmployeeResponse toResponse(Employee employee) {
+		return new EmployeeResponse(
+				employee.getUserName().toUpperCase(),
+				employee.getGender(),
+				employee.getSalary()
+				);
+	}
+
+}

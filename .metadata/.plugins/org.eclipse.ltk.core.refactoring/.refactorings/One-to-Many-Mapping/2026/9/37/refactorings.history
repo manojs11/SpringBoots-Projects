@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete element from project &apos;One-to-Many-Mapping&apos;&#x0D;&#x0A;- Original project: &apos;One-to-Many-Mapping&apos;&#x0D;&#x0A;- Original element: &apos;One-to-Many-Mapping/src/main/java/com.example.demo.ServiceImpl&apos;" description="Delete element" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.example.demo.ServiceImpl" elements="1" flags="589830" id="org.eclipse.jdt.ui.delete" resources="0" stamp="1788972371703" subPackages="false" version="1.0"/>
+</session>

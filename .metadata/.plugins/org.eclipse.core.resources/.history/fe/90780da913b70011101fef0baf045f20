@@ -1,0 +1,27 @@
+package com.example.demo;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class EmployeeMapper {
+
+	public Employee toEntity(EmployeeRequest request) {
+		Employee obj = Employee.builder()
+
+				.userName(request.getUsername()).gender(request.getGender())
+
+				.salary(request.getSalary()).build();
+
+		return obj;
+
+	}
+	
+	public EmployeeResponse toResponse(Employee employee) {
+		return new EmployeeResponse(
+				employee.getUserName(),
+				employee.getGender(),
+				employee.getSalary()
+				);
+	}
+
+}
